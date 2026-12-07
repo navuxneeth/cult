@@ -447,7 +447,7 @@ function nextDay(){
   }
   // seller side falls (ease-out so the first days move most)
   const eased = 1 - Math.pow(1 - progress, 1.6);
-  const target = round100(m.start - totalGap*eased*0.96);
+  const target = Math.ceil((m.start - totalGap*eased*0.96)/100)*100 - 1;
   const drop = m.seller - target;
   if (drop > 0){ m.seller = target; m.events.push({ t:'seller', txt:`${seller} cut ${m.size} to <b>${inr(target)}</b>, down ${inr(drop)}.`, when }); }
   // demand signal grows
