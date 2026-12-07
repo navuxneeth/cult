@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#040b26">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Meet Me There">
+<meta name="description" content="Meet Me There: name your price on Culture Circle. Sellers come down, you save up, and you meet in the middle.">
+<title>Meet Me There | Culture Circle concept by Navaneeth Sankar K P</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://culture-circle.gumlet.io">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="desk-note" aria-hidden="true">
+    <h1 class="desk-title">Meet <em>Me</em> There</h1>
+    <p>A concept for Culture Circle. Name your price on a pair you love. Sellers come down. You save up. You meet in the middle.</p>
+    <p class="desk-small">Best on your phone. Scan or open<br><strong>navuxneeth.github.io/cult</strong></p>
+    <canvas id="qr" width="160" height="160"></canvas>
+    <p class="desk-small">By Navaneeth Sankar K P<br>MIT Institute of Design, B.Des UX</p>
+  </aside>
+
+  <div class="device">
+    <div id="app" class="app" aria-live="polite"></div>
+    <div id="sheet-root"></div>
+    <div id="toast-root"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrious@4.0.2/dist/qrious.min.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
