@@ -567,3 +567,5 @@ a{color:inherit;text-decoration:none}
 .fund-card::after{width:110px;height:110px;right:-34px;top:-34px}
 .fund-card .l,.fund-card .v,.fund-card .s{position:relative;z-index:1;max-width:82%}
 .hlogo{filter:invert(1) brightness(1.6)}
+.sheet{padding-bottom:0}
+.sheet-foot{padding-bottom:max(12px,env(safe-area-inset-bottom))}

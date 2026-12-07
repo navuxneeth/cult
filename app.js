@@ -562,6 +562,9 @@ function render(){
     default: html = Home();
   }
   app.innerHTML = html;
+  // pin bars outside the scroll area so they stay put while the page scrolls
+  const pin = document.getElementById('pin-root'); pin.innerHTML = '';
+  app.querySelectorAll('.nav,.buybar,.passbar,.ff').forEach(el => pin.appendChild(el));
   app.classList.toggle('no-nav', r==='pdp' || r==='cart' || r==='activity' || r==='profile' || r==='wishlist');
   app.scrollTop = keepScroll;
   const so = app.querySelector('.size.on'); if (so) so.parentElement.scrollLeft = so.offsetLeft - 16;
